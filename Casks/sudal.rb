@@ -1,6 +1,6 @@
 cask "sudal" do
-  version "0.26.0"
-  sha256 "bacad1fc479377b756558fbe55ee20a4f2cbd1f84afe76e37964d8a34da7e67f"
+  version "0.27.0"
+  sha256 "e29abc090afc54baca5d88b22d3536260f28b670cd5210a6dc320a2ba03361e7"
 
   url "https://github.com/97kim/sudal/releases/download/v#{version}/sudal-#{version}-arm64.dmg"
   name "Sudal"
